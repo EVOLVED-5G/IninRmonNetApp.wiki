@@ -6,8 +6,8 @@
 
 | Severity | Number of vulnerabilities |
 |---|---|
-| HIGH | 8 |
-| MEDIUM | 118 |
+| HIGH | 7 |
+| MEDIUM | 112 |
 | LOW | 141 |
 
 ***
@@ -17,25 +17,15 @@
 |  Severity | ID | Title | PkgName | InstalledVersion | FixedVersion |
 |---|---|---|---|---|---|
 |HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|4.15.0-211.222||
-|HIGH|[CVE-2023-30456](https://nvd.nist.gov/vuln/detail/CVE-2023-30456)|missing consistency checks for CR0 and CR4|linux-libc-dev|4.15.0-211.222||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.15.0-211.222||
 |HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in Netfilter nf_tables when processing batch requests can lead to privilege escalatio|linux-libc-dev|4.15.0-211.222||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
 |HIGH|[CVE-2022-40898](https://nvd.nist.gov/vuln/detail/CVE-2022-40898)|remote attackers can cause  denial of service via attacker controlled input to wheel cli|wheel|0.36.2|0.38.1|
-|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)|binutils: Out of bounds read in parse_module function in bfd/vms-alpha.c|binutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)|binutils: Field `file_table` of `struct module *module` is uninitialized|binutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)|binutils: Field `the_bfd` of `asymbol` is uninitialized in function `bfd_mach_o_get_synthetic_symtab|binutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-common|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)|binutils: Out of bounds read in parse_module function in bfd/vms-alpha.c|binutils-common|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)|binutils: Field `file_table` of `struct module *module` is uninitialized|binutils-common|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)|binutils: Field `the_bfd` of `asymbol` is uninitialized in function `bfd_mach_o_get_synthetic_symtab|binutils-common|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)|binutils: Out of bounds read in parse_module function in bfd/vms-alpha.c|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)|binutils: Field `file_table` of `struct module *module` is uninitialized|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)|binutils: Field `the_bfd` of `asymbol` is uninitialized in function `bfd_mach_o_get_synthetic_symtab|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
+|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils|2.30-21ubuntu1~18.04.9||
+|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-common|2.30-21ubuntu1~18.04.9||
+|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.9||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|cpp-7|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|g++-7|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|gcc-7|7.5.0-3ubuntu1~18.04||
@@ -44,10 +34,7 @@
 |MEDIUM|[CVE-2016-1585](https://nvd.nist.gov/vuln/detail/CVE-2016-1585)|In all versions of AppArmor mount rules are accidentally widened when  ...|libapparmor1|2.12-4ubuntu5.1||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libasan4|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libatomic1|8.4.0-1ubuntu1~18.04||
-|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|libbinutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25584](https://nvd.nist.gov/vuln/detail/CVE-2023-25584)|binutils: Out of bounds read in parse_module function in bfd/vms-alpha.c|libbinutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25585](https://nvd.nist.gov/vuln/detail/CVE-2023-25585)|binutils: Field `file_table` of `struct module *module` is uninitialized|libbinutils|2.30-21ubuntu1~18.04.8||
-|MEDIUM|[CVE-2023-25588](https://nvd.nist.gov/vuln/detail/CVE-2023-25588)|binutils: Field `the_bfd` of `asymbol` is uninitialized in function `bfd_mach_o_get_synthetic_symtab|libbinutils|2.30-21ubuntu1~18.04.8||
+|MEDIUM|[CVE-2021-45078](https://nvd.nist.gov/vuln/detail/CVE-2021-45078)|binutils: out-of-bounds write in stab_xcoff_builtin_type() in stabs.c|libbinutils|2.30-21ubuntu1~18.04.9||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libcc1-0|8.4.0-1ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libcilkrts5|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libgcc-7-dev|7.5.0-3ubuntu1~18.04||
@@ -56,10 +43,11 @@
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libitm1|8.4.0-1ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|liblsan0|8.4.0-1ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libmpx2|8.4.0-1ubuntu1~18.04||
-|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncurses5|6.1-1ubuntu1.18.04||
-|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw5|6.1-1ubuntu1.18.04||
+|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |MEDIUM|[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)|HTTP/2: large amount of data requests leads to denial of service|libnghttp2-14|1.30.0-1ubuntu1||
 |MEDIUM|[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)|HTTP/2: flood using PRIORITY frames results in excessive resource consumption|libnghttp2-14|1.30.0-1ubuntu1||
+|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.26|5.26.1-6ubuntu0.6||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.6-dev|3.6.9-1~18.04ubuntu1.12||
@@ -71,7 +59,7 @@
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libquadmath0|8.4.0-1ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libstdc++-7-dev|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libstdc++6|8.4.0-1ubuntu1~18.04||
-|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo5|6.1-1ubuntu1.18.04||
+|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libtinfo5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libtsan0|8.4.0-1ubuntu1~18.04||
 |MEDIUM|[CVE-2020-13844](https://nvd.nist.gov/vuln/detail/CVE-2020-13844)|ARM straight-line speculation vulnerability|libubsan0|7.5.0-3ubuntu1~18.04||
 |MEDIUM|[CVE-2013-7445](https://nvd.nist.gov/vuln/detail/CVE-2013-7445)|kernel: memory exhaustion via crafted Graphics Execution Manager (GEM) objects|linux-libc-dev|4.15.0-211.222||
@@ -131,8 +119,12 @@
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-28466](https://nvd.nist.gov/vuln/detail/CVE-2023-28466)|a race condition in do_tls_getsockopt in net/tls/tls_main.c may lead to use-after-free or NULL point|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-30772](https://nvd.nist.gov/vuln/detail/CVE-2023-30772)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.15.0-211.222||
-|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.1-1ubuntu1.18.04||
-|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.1-1ubuntu1.18.04||
+|MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.15.0-211.222||
+|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.26.1-6ubuntu0.6||
+|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.26.1-6ubuntu0.6||
+|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.26|5.26.1-6ubuntu0.6||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.6-dev|3.6.9-1~18.04ubuntu1.12||
@@ -141,39 +133,40 @@
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.6-minimal|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2021-31879](https://nvd.nist.gov/vuln/detail/CVE-2021-31879)|wget: authorization header disclosure on redirect|wget|1.19.4-1ubuntu2.2||
 |MEDIUM|[CVE-2023-23931](https://nvd.nist.gov/vuln/detail/CVE-2023-23931)|memory corruption via immutable objects|cryptography|38.0.4|39.0.1|
+|MEDIUM|[CVE-2023-32681](https://nvd.nist.gov/vuln/detail/CVE-2023-32681)|Unintended leak of Proxy-Authorization header|requests|2.26.0|2.31.0|
 |MEDIUM|[CVE-2022-40897](https://nvd.nist.gov/vuln/detail/CVE-2022-40897)|Regular Expression Denial of Service (ReDoS) in package_index.py|setuptools|59.6.0|65.5.1|
-|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-common|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils-common|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils-common|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.8||
+|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-common|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils-common|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils-common|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-common|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|binutils-x86-64-linux-gnu|2.30-21ubuntu1~18.04.9||
 |LOW|[CVE-2016-2781](https://nvd.nist.gov/vuln/detail/CVE-2016-2781)|coreutils: Non-privileged session can escape to the parent session in chroot|coreutils|8.28-1ubuntu1||
 |LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|curl|7.58.0-2ubuntu3.24||
 |LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|curl|7.58.0-2ubuntu3.24||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|dirmngr|2.2.4-1ubuntu1.6||
 |LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|git: client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages t|git|1:2.17.1-1ubuntu0.18||
 |LOW|[CVE-2018-1000021](https://nvd.nist.gov/vuln/detail/CVE-2018-1000021)|git: client prints server-sent ANSI escape codes to the terminal, allowing for unverified messages t|git-man|1:2.17.1-1ubuntu0.18||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg-l10n|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gnupg-utils|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-agent|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-wks-client|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpg-wks-server|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgconf|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgsm|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|gnupg: denial of service issue (resource consumption) using compressed packets|gpgv|2.2.4-1ubuntu1.6||
-|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|libbinutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|libbinutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|libbinutils|2.30-21ubuntu1~18.04.8||
-|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.30-21ubuntu1~18.04.8||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg-l10n|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gnupg-utils|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-agent|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-wks-client|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpg-wks-server|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgconf|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgsm|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2022-3219](https://nvd.nist.gov/vuln/detail/CVE-2022-3219)|denial of service issue (resource consumption) using compressed packets|gpgv|2.2.4-1ubuntu1.6||
+|LOW|[CVE-2017-13716](https://nvd.nist.gov/vuln/detail/CVE-2017-13716)|binutils: Memory leak with the C++ symbol demangler routine in libiberty|libbinutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2018-20657](https://nvd.nist.gov/vuln/detail/CVE-2018-20657)|libiberty: Memory leak in demangle_template function resulting in a denial of service|libbinutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2019-1010204](https://nvd.nist.gov/vuln/detail/CVE-2019-1010204)|binutils: Improper Input Validation, Signed/Unsigned Comparison, Out-of-bounds Read in gold/fileread|libbinutils|2.30-21ubuntu1~18.04.9||
+|LOW|[CVE-2021-46195](https://nvd.nist.gov/vuln/detail/CVE-2021-46195)|gcc: uncontrolled recursion in libiberty/rust-demangle.c|libbinutils|2.30-21ubuntu1~18.04.9||
 |LOW|[CVE-2009-5155](https://nvd.nist.gov/vuln/detail/CVE-2009-5155)|glibc: parse_reg_exp in posix/regcomp.c misparses alternatives leading to denial of service or trigg|libc-bin|2.27-3ubuntu1.6||
 |LOW|[CVE-2015-8985](https://nvd.nist.gov/vuln/detail/CVE-2015-8985)|glibc: potential denial of service in pop_fail_stack()|libc-bin|2.27-3ubuntu1.6||
 |LOW|[CVE-2016-20013](https://nvd.nist.gov/vuln/detail/CVE-2016-20013)||libc-bin|2.27-3ubuntu1.6||
@@ -194,24 +187,24 @@
 |LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|glib: DoS caused by malicious serialised variant|libglib2.0-0|2.56.4-0ubuntu0.18.04.9||
 |LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|glib: DoS caused by handling a malicious text-form variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
 |LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|glib: DoS caused by malicious serialised variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
-|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libncursesw5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libncursesw5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncursesw5|6.1-1ubuntu1.18.04||
+|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |LOW|[CVE-2017-11164](https://nvd.nist.gov/vuln/detail/CVE-2017-11164)|pcre: OP_KETRMAX feature in the match function in pcre_exec.c|libpcre3|2:8.39-9ubuntu0.1||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.6|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.6-dev|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.6-minimal|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|libpython3.6-stdlib|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|libsystemd0|237-3ubuntu10.57||
-|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libtinfo5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libtinfo5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo5|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo5|6.1-1ubuntu1.18.04||
+|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libtinfo5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libtinfo5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libtinfo5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|libtinfo5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |LOW|[CVE-2023-26604](https://nvd.nist.gov/vuln/detail/CVE-2023-26604)|privilege escalation via the less pager|libudev1|237-3ubuntu10.57||
 |LOW|[CVE-2016-10723](https://nvd.nist.gov/vuln/detail/CVE-2016-10723)|An issue was discovered in the Linux kernel through 4.17.2. Since the  ...|linux-libc-dev|4.15.0-211.222||
 |LOW|[CVE-2017-0537](https://nvd.nist.gov/vuln/detail/CVE-2017-0537)||linux-libc-dev|4.15.0-211.222||
@@ -261,14 +254,14 @@
 |LOW|[CVE-2009-5155](https://nvd.nist.gov/vuln/detail/CVE-2009-5155)|glibc: parse_reg_exp in posix/regcomp.c misparses alternatives leading to denial of service or trigg|multiarch-support|2.27-3ubuntu1.6||
 |LOW|[CVE-2015-8985](https://nvd.nist.gov/vuln/detail/CVE-2015-8985)|glibc: potential denial of service in pop_fail_stack()|multiarch-support|2.27-3ubuntu1.6||
 |LOW|[CVE-2016-20013](https://nvd.nist.gov/vuln/detail/CVE-2016-20013)||multiarch-support|2.27-3ubuntu1.6||
-|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|ncurses-base|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|ncurses-base|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-base|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|ncurses-bin|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|ncurses-bin|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.1-1ubuntu1.18.04||
-|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.1-1ubuntu1.18.04||
+|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
+|LOW|[CVE-2022-29458](https://nvd.nist.gov/vuln/detail/CVE-2022-29458)|ncurses: segfaulting OOB read|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |LOW|[CVE-2018-12327](https://nvd.nist.gov/vuln/detail/CVE-2018-12327)|ntp: Stack-based buffer overflow in ntpq and ntpdc allows denial of service or code execution|ntpdate|1:4.2.8p10+dfsg-5ubuntu7.3||
 |LOW|[CVE-2018-7170](https://nvd.nist.gov/vuln/detail/CVE-2018-7170)|ntp: Ephemeral association time spoofing additional protection|ntpdate|1:4.2.8p10+dfsg-5ubuntu7.3||
 |LOW|[CVE-2020-14145](https://nvd.nist.gov/vuln/detail/CVE-2020-14145)|openssh: Observable discrepancy leading to an information leak in the algorithm negotiation|openssh-client|1:7.6p1-4ubuntu0.7||
@@ -284,4 +277,4 @@
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-dev|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-minimal|3.6.9-1~18.04ubuntu1.12||
 ***
-Date: 2023-05-22
+Date: 2023-05-26
