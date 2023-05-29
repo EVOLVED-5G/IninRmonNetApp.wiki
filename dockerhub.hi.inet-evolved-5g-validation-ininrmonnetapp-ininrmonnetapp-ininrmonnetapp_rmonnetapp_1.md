@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | HIGH | 7 |
-| MEDIUM | 112 |
+| MEDIUM | 113 |
 | LOW | 141 |
 
 ***
@@ -114,6 +114,7 @@
 |MEDIUM|[CVE-2023-2002](https://nvd.nist.gov/vuln/detail/CVE-2023-2002)|Unauthorized management command execution|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-2007](https://nvd.nist.gov/vuln/detail/CVE-2023-2007)|DPT I2O controller TOCTOU information disclosure vulnerability|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-20938](https://nvd.nist.gov/vuln/detail/CVE-2023-20938)|In binder_transaction_buffer_release of binder.c, there is a possible  ...|linux-libc-dev|4.15.0-211.222||
+|MEDIUM|[CVE-2023-2176](https://nvd.nist.gov/vuln/detail/CVE-2023-2176)|Slab-out-of-bound read in compare_netdev_and_ip|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-2194](https://nvd.nist.gov/vuln/detail/CVE-2023-2194)|out-of-bounds write in xgene_slimpro_i2c_xfer()|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-23000](https://nvd.nist.gov/vuln/detail/CVE-2023-23000)|kernel: incorrect return value for the error case in the tegra_xusb_find_port_node|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-23454](https://nvd.nist.gov/vuln/detail/CVE-2023-23454)|slab-out-of-bounds read vulnerabilities in cbq_classify|linux-libc-dev|4.15.0-211.222||
@@ -277,4 +278,4 @@
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-dev|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-minimal|3.6.9-1~18.04ubuntu1.12||
 ***
-Date: 2023-05-26
+Date: 2023-05-29
