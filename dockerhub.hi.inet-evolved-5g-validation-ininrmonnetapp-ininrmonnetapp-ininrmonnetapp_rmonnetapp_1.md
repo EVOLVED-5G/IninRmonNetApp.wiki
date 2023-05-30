@@ -7,7 +7,7 @@
 | Severity | Number of vulnerabilities |
 |---|---|
 | HIGH | 7 |
-| MEDIUM | 113 |
+| MEDIUM | 109 |
 | LOW | 141 |
 
 ***
@@ -18,7 +18,7 @@
 |---|---|---|---|---|---|
 |HIGH|[CVE-2023-1380](https://nvd.nist.gov/vuln/detail/CVE-2023-1380)|a USB-accessible slab-out-of-bounds read in brcmfmac|linux-libc-dev|4.15.0-211.222||
 |HIGH|[CVE-2023-31436](https://nvd.nist.gov/vuln/detail/CVE-2023-31436)|out-of-bounds write in qfq_change_class function|linux-libc-dev|4.15.0-211.222||
-|HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in Netfilter nf_tables when processing batch requests can lead to privilege escalatio|linux-libc-dev|4.15.0-211.222||
+|HIGH|[CVE-2023-32233](https://nvd.nist.gov/vuln/detail/CVE-2023-32233)|use-after-free in nf_tables when processing batch requests can lead to privilege escalation|linux-libc-dev|4.15.0-211.222||
 |HIGH|[CVE-2022-23491](https://nvd.nist.gov/vuln/detail/CVE-2022-23491)|python-certifi: untrusted root certificates|certifi|2021.10.8|2022.12.7|
 |HIGH|[CVE-2023-0286](https://nvd.nist.gov/vuln/detail/CVE-2023-0286)|X.400 address type confusion in X.509 GeneralName|cryptography|38.0.4|39.0.1|
 |HIGH|[CVE-2022-42969](https://nvd.nist.gov/vuln/detail/CVE-2022-42969)|The py library through 1.11.0 for Python allows remote attackers to co ...|py|1.11.0||
@@ -47,7 +47,6 @@
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|libncursesw5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |MEDIUM|[CVE-2019-9511](https://nvd.nist.gov/vuln/detail/CVE-2019-9511)|HTTP/2: large amount of data requests leads to denial of service|libnghttp2-14|1.30.0-1ubuntu1||
 |MEDIUM|[CVE-2019-9513](https://nvd.nist.gov/vuln/detail/CVE-2019-9513)|HTTP/2: flood using PRIORITY frames results in excessive resource consumption|libnghttp2-14|1.30.0-1ubuntu1||
-|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|libperl5.26|5.26.1-6ubuntu0.6||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|libpython3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|libpython3.6-dev|3.6.9-1~18.04ubuntu1.12||
@@ -123,9 +122,6 @@
 |MEDIUM|[CVE-2023-33203](https://nvd.nist.gov/vuln/detail/CVE-2023-33203)|The Linux kernel before 6.2.9 has a race condition and resultant use-a ...|linux-libc-dev|4.15.0-211.222||
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-base|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |MEDIUM|[CVE-2023-29491](https://nvd.nist.gov/vuln/detail/CVE-2023-29491)|Local users can trigger security-relevant memory corruption via malformed data|ncurses-bin|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
-|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl|5.26.1-6ubuntu0.6||
-|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-base|5.26.1-6ubuntu0.6||
-|MEDIUM|[CVE-2023-31484](https://nvd.nist.gov/vuln/detail/CVE-2023-31484)|CPAN.pm before 2.35 does not verify TLS certificates when downloading  ...|perl-modules-5.26|5.26.1-6ubuntu0.6||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-27043](https://nvd.nist.gov/vuln/detail/CVE-2023-27043)|Parsing errors in email/_parseaddr.py lead to incorrect value in email address part of tuple|python3.6|3.6.9-1~18.04ubuntu1.12||
 |MEDIUM|[CVE-2023-24329](https://nvd.nist.gov/vuln/detail/CVE-2023-24329)|urllib.parse url blocklisting bypass|python3.6-dev|3.6.9-1~18.04ubuntu1.12||
@@ -184,10 +180,10 @@
 |LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl3-gnutls|7.58.0-2ubuntu3.24||
 |LOW|[CVE-2023-28321](https://nvd.nist.gov/vuln/detail/CVE-2023-28321)|IDN wildcard match may lead to Improper Cerificate Validation|libcurl4|7.58.0-2ubuntu3.24||
 |LOW|[CVE-2023-28322](https://nvd.nist.gov/vuln/detail/CVE-2023-28322)|more POST-after-PUT confusion|libcurl4|7.58.0-2ubuntu3.24||
-|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|glib: DoS caused by handling a malicious text-form variant|libglib2.0-0|2.56.4-0ubuntu0.18.04.9||
-|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|glib: DoS caused by malicious serialised variant|libglib2.0-0|2.56.4-0ubuntu0.18.04.9||
-|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|glib: DoS caused by handling a malicious text-form variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
-|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|glib: DoS caused by malicious serialised variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-0|2.56.4-0ubuntu0.18.04.9||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-0|2.56.4-0ubuntu0.18.04.9||
+|LOW|[CVE-2023-24593](https://nvd.nist.gov/vuln/detail/CVE-2023-24593)|DoS caused by handling a malicious text-form variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
+|LOW|[CVE-2023-25180](https://nvd.nist.gov/vuln/detail/CVE-2023-25180)|DoS caused by malicious serialised variant|libglib2.0-data|2.56.4-0ubuntu0.18.04.9||
 |LOW|[CVE-2019-17594](https://nvd.nist.gov/vuln/detail/CVE-2019-17594)|ncurses: heap-based buffer overflow in the _nc_find_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |LOW|[CVE-2019-17595](https://nvd.nist.gov/vuln/detail/CVE-2019-17595)|ncurses: heap-based buffer overflow in the fmt_entry function in tinfo/comp_hash.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
 |LOW|[CVE-2021-39537](https://nvd.nist.gov/vuln/detail/CVE-2021-39537)|ncurses: heap-based buffer overflow in _nc_captoinfo() in captoinfo.c|libncurses5|6.1-1ubuntu1.18.04|6.1-1ubuntu1.18.04.1|
@@ -278,4 +274,4 @@
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-dev|3.6.9-1~18.04ubuntu1.12||
 |LOW|[CVE-2021-28861](https://nvd.nist.gov/vuln/detail/CVE-2021-28861)|open redirection vulnerability in lib/http/server.py may lead to information disclosure|python3.6-minimal|3.6.9-1~18.04ubuntu1.12||
 ***
-Date: 2023-05-29
+Date: 2023-05-30
