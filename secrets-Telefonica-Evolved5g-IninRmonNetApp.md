@@ -22,9 +22,9 @@
 |low|Dominios expuestos|mage push --all-tags dockerhub.hi.inet|[pac/Jenkins-build.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-build.groovy#L46-L46)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 |low|Dominios expuestos|FROM dockerhub.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/iac/slave/Dockerfile#L4-L4)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 |low|Dominios expuestos|te --quiet https://artifactory.hi.inet|[iac/slave/Dockerfile](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/iac/slave/Dockerfile#L77-L77)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
-|low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-deploy.groovy#L13-L13)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-destroy.groovy#L13-L13)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
+|low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-deploy.groovy#L13-L13)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 ***
-Date: 2023-06-05
+Date: 2023-09-25
 
 
