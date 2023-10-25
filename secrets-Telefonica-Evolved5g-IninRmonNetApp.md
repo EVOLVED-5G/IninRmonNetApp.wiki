@@ -25,6 +25,6 @@
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-deploy.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-deploy.groovy#L13-L13)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 |low|Dominios expuestos|FT_URL= 'https://openshift-epg.hi.inet|[pac/Jenkins-destroy.groovy](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/blob/e065e68a8b0d0601b53fa7563838a711f12163b8/pac/Jenkins-destroy.groovy#L13-L13)|[Add repo](https://github.com/Telefonica/Evolved5g-IninRmonNetApp/commit/e065e68a8b0d0601b53fa7563838a711f12163b8)|ALEJANDRO MOLINA SANCHEZ|2022-05-24 13:55|
 ***
-Date: 2023-10-23
+Date: 2023-10-25
 
 
